@@ -361,6 +361,8 @@ func _build_game_over_panel() -> void:
 	panel = ColorRect.new()
 	panel.color = Color(0, 0, 0, 0.82)
 	panel.set_anchors_preset(Control.PRESET_FULL_RECT)
+	panel.mouse_filter = Control.MOUSE_FILTER_STOP
+	panel.process_mode = Node.PROCESS_MODE_ALWAYS
 	panel.visible = false
 	add_child(panel)
 
@@ -427,6 +429,7 @@ func _make_button(text: String) -> Button:
 	var button := Button.new()
 	button.text = text
 	button.custom_minimum_size = Vector2(280, 56)
+	button.process_mode = Node.PROCESS_MODE_ALWAYS
 	button.add_theme_font_size_override("font_size", BUTTON_SIZE)
 	return button
 

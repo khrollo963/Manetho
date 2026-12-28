@@ -266,6 +266,15 @@ func _ready() -> void:
 	_build_background()
 	_generate()
 
+	# Mobile controls — Endless Mode: Duck + Jump + Melee + Attack
+	var mc: MobileControls = MobileControls.new()
+	mc.show_dpad = false
+	mc.show_jump = true
+	mc.show_shoot = true
+	mc.show_melee = true
+	mc.show_duck = true
+	add_child(mc)
+
 
 func _process(_delta: float) -> void:
 	if finished:

@@ -9,6 +9,14 @@ func _ready() -> void:
 	collision_mask = 1
 	add_to_group("enemy_projectiles")
 	area_entered.connect(_on_area_entered)
+	body_entered.connect(_on_body_entered)
+
+
+func _on_body_entered(body: Node2D) -> void:
+	var player: Node2D = get_tree().get_first_node_in_group("player") as Node2D
+	if body == player and body.has_method("take_damage_story"):
+		body.take_damage_story(1)
+		queue_free()
 
 func _physics_process(delta: float) -> void:
 	age += delta

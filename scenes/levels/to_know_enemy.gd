@@ -9,6 +9,7 @@ var feedback_tween: Tween
 var damage_flash_timer: float = 0.0
 var patrol_origin_x: float = 0.0
 var patrol_direction: float = 1.0
+var patrol_range: float = 0.0
 var attack_animation_timer: float = 0.0
 
 
