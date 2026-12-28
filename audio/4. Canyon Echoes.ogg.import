@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cvh1t24r7gsxi"
+path="res://.godot/imported/4. Canyon Echoes.ogg-27f308fd56a5f3f9e2ca545a2eae34d8.oggvorbisstr"
+
+[deps]
+
+source_file="res://audio/4. Canyon Echoes.ogg"
+dest_files=["res://.godot/imported/4. Canyon Echoes.ogg-27f308fd56a5f3f9e2ca545a2eae34d8.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

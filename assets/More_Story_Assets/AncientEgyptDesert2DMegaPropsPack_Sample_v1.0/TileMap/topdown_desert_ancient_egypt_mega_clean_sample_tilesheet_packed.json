@@ -1,0 +1,346 @@
+{
+  "type": "packed-texture-atlas",
+  "image": "topdown_desert_ancient_egypt_mega_clean_sample_tilesheet_packed.png",
+  "count": 24,
+  "width": 1024,
+  "height": 912,
+  "spacing": 4,
+  "frames": {
+    "broken_wall_hieroglyph": {
+      "category": "ruins",
+      "file": "Tiles/Ruins/sand_ruins_broken_wall_hieroglyph_01.png",
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "width": 191,
+        "height": 192
+      },
+      "anchor": {
+        "x": 95,
+        "y": 181
+      }
+    },
+    "treasure_chest_gold": {
+      "category": "relics",
+      "file": "Tiles/Relics/sand_relics_treasure_chest_gold_01.png",
+      "frame": {
+        "x": 199,
+        "y": 4,
+        "width": 190,
+        "height": 192
+      },
+      "anchor": {
+        "x": 95,
+        "y": 180
+      }
+    },
+    "papyrus_reed_cluster": {
+      "category": "flora",
+      "file": "Tiles/Flora/sand_flora_papyrus_reed_cluster_01.png",
+      "frame": {
+        "x": 393,
+        "y": 4,
+        "width": 185,
+        "height": 192
+      },
+      "anchor": {
+        "x": 92,
+        "y": 180
+      }
+    },
+    "market_stall_canopy": {
+      "category": "camp",
+      "file": "Tiles/Camp/sand_camp_market_stall_canopy_01.png",
+      "frame": {
+        "x": 582,
+        "y": 4,
+        "width": 183,
+        "height": 192
+      },
+      "anchor": {
+        "x": 91,
+        "y": 180
+      }
+    },
+    "ruined_archway": {
+      "category": "ruins",
+      "file": "Tiles/Ruins/sand_ruins_ruined_archway_01.png",
+      "frame": {
+        "x": 769,
+        "y": 4,
+        "width": 182,
+        "height": 192
+      },
+      "anchor": {
+        "x": 91,
+        "y": 182
+      }
+    },
+    "date_palm": {
+      "category": "flora",
+      "file": "Tiles/Flora/sand_flora_date_palm_01.png",
+      "frame": {
+        "x": 4,
+        "y": 200,
+        "width": 169,
+        "height": 192
+      },
+      "anchor": {
+        "x": 84,
+        "y": 182
+      }
+    },
+    "sarcophagus_open": {
+      "category": "relics",
+      "file": "Tiles/Relics/sand_relics_sarcophagus_open_01.png",
+      "frame": {
+        "x": 177,
+        "y": 200,
+        "width": 162,
+        "height": 192
+      },
+      "anchor": {
+        "x": 81,
+        "y": 180
+      }
+    },
+    "golden_mask": {
+      "category": "relics",
+      "file": "Tiles/Relics/sand_relics_golden_mask_01.png",
+      "frame": {
+        "x": 343,
+        "y": 200,
+        "width": 153,
+        "height": 192
+      },
+      "anchor": {
+        "x": 76,
+        "y": 180
+      }
+    },
+    "water_well_stone": {
+      "category": "camp",
+      "file": "Tiles/Camp/sand_camp_water_well_stone_01.png",
+      "frame": {
+        "x": 500,
+        "y": 200,
+        "width": 150,
+        "height": 192
+      },
+      "anchor": {
+        "x": 75,
+        "y": 180
+      }
+    },
+    "cactus_tall": {
+      "category": "flora",
+      "file": "Tiles/Flora/sand_flora_cactus_tall_01.png",
+      "frame": {
+        "x": 654,
+        "y": 200,
+        "width": 103,
+        "height": 192
+      },
+      "anchor": {
+        "x": 51,
+        "y": 182
+      }
+    },
+    "obelisk": {
+      "category": "monuments",
+      "file": "Tiles/Monuments/sand_monuments_obelisk_01.png",
+      "frame": {
+        "x": 761,
+        "y": 200,
+        "width": 95,
+        "height": 192
+      },
+      "anchor": {
+        "x": 47,
+        "y": 182
+      }
+    },
+    "palm_ringed_spring": {
+      "category": "oasis",
+      "file": "Tiles/Oasis/sand_oasis_palm_ringed_spring_01.png",
+      "frame": {
+        "x": 4,
+        "y": 396,
+        "width": 192,
+        "height": 191
+      },
+      "anchor": {
+        "x": 96,
+        "y": 180
+      }
+    },
+    "bedouin_tent": {
+      "category": "camp",
+      "file": "Tiles/Camp/sand_camp_bedouin_tent_01.png",
+      "frame": {
+        "x": 200,
+        "y": 396,
+        "width": 192,
+        "height": 174
+      },
+      "anchor": {
+        "x": 96,
+        "y": 164
+      }
+    },
+    "sphinx_statue": {
+      "category": "monuments",
+      "file": "Tiles/Monuments/sand_monuments_sphinx_statue_01.png",
+      "frame": {
+        "x": 396,
+        "y": 396,
+        "width": 192,
+        "height": 167
+      },
+      "anchor": {
+        "x": 96,
+        "y": 156
+      }
+    },
+    "floor_sand_rippled": {
+      "category": "architecture",
+      "file": "Tiles/Architecture/sand_architecture_floor_sand_rippled_01.png",
+      "frame": {
+        "x": 592,
+        "y": 396,
+        "width": 192,
+        "height": 165
+      },
+      "anchor": {
+        "x": 96,
+        "y": 154
+      }
+    },
+    "half_buried_statue": {
+      "category": "ruins",
+      "file": "Tiles/Ruins/sand_ruins_half_buried_statue_01.png",
+      "frame": {
+        "x": 788,
+        "y": 396,
+        "width": 192,
+        "height": 165
+      },
+      "anchor": {
+        "x": 96,
+        "y": 154
+      }
+    },
+    "floor_hieroglyph_carved": {
+      "category": "architecture",
+      "file": "Tiles/Architecture/sand_architecture_floor_hieroglyph_carved_01.png",
+      "frame": {
+        "x": 4,
+        "y": 591,
+        "width": 192,
+        "height": 164
+      },
+      "anchor": {
+        "x": 96,
+        "y": 153
+      }
+    },
+    "papyrus_boat_moored": {
+      "category": "oasis",
+      "file": "Tiles/Oasis/sand_oasis_papyrus_boat_moored_01.png",
+      "frame": {
+        "x": 200,
+        "y": 591,
+        "width": 192,
+        "height": 157
+      },
+      "anchor": {
+        "x": 96,
+        "y": 147
+      }
+    },
+    "great_pyramid": {
+      "category": "monuments",
+      "file": "Tiles/Monuments/sand_monuments_great_pyramid_01.png",
+      "frame": {
+        "x": 396,
+        "y": 591,
+        "width": 192,
+        "height": 155
+      },
+      "anchor": {
+        "x": 96,
+        "y": 145
+      }
+    },
+    "mesa_flat_top": {
+      "category": "terrain",
+      "file": "Tiles/Terrain/sand_terrain_mesa_flat_top_01.png",
+      "frame": {
+        "x": 592,
+        "y": 591,
+        "width": 192,
+        "height": 145
+      },
+      "anchor": {
+        "x": 96,
+        "y": 136
+      }
+    },
+    "oasis_pool_large": {
+      "category": "oasis",
+      "file": "Tiles/Oasis/sand_oasis_oasis_pool_large_01.png",
+      "frame": {
+        "x": 788,
+        "y": 591,
+        "width": 192,
+        "height": 145
+      },
+      "anchor": {
+        "x": 96,
+        "y": 137
+      }
+    },
+    "wall_sandstone_block": {
+      "category": "architecture",
+      "file": "Tiles/Architecture/sand_architecture_wall_sandstone_block_01.png",
+      "frame": {
+        "x": 4,
+        "y": 759,
+        "width": 192,
+        "height": 145
+      },
+      "anchor": {
+        "x": 96,
+        "y": 134
+      }
+    },
+    "sandstone_arch_natural": {
+      "category": "terrain",
+      "file": "Tiles/Terrain/sand_terrain_sandstone_arch_natural_01.png",
+      "frame": {
+        "x": 200,
+        "y": 759,
+        "width": 192,
+        "height": 141
+      },
+      "anchor": {
+        "x": 96,
+        "y": 132
+      }
+    },
+    "sand_dune_large": {
+      "category": "terrain",
+      "file": "Tiles/Terrain/sand_terrain_sand_dune_large_01.png",
+      "frame": {
+        "x": 396,
+        "y": 759,
+        "width": 192,
+        "height": 130
+      },
+      "anchor": {
+        "x": 96,
+        "y": 121
+      }
+    }
+  }
+}

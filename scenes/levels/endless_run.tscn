@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://8a1devxj5nbo"]
+
+[ext_resource type="Script" uid="uid://bnjcwq5tchanb" path="res://scenes/levels/endless_run.gd" id="1_level"]
+[ext_resource type="PackedScene" uid="uid://dq8kp6t46w4lu" path="res://scenes/characters/player/player.tscn" id="2_player"]
+[ext_resource type="Script" uid="uid://cbekkxn4l0xh" path="res://scenes/levels/hud.gd" id="3_hud"]
+[ext_resource type="AudioStream" uid="uid://ds81mxmsl3k5b" path="res://audio/5. Sunblade Horizon.ogg" id="4_d4o5h"]
+
+[sub_resource type="Gradient" id="Gradient_sky"]
+offsets = PackedFloat32Array(0, 0.36, 0.66)
+colors = PackedColorArray(0.055, 0.075, 0.29, 1, 0.298, 0.161, 0.302, 1, 0.925, 0.612, 0.243, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sky"]
+gradient = SubResource("Gradient_sky")
+width = 8
+height = 256
+fill_to = Vector2(0, 1)
+
+[node name="EndlessRun" type="Node2D" unique_id=1829303396]
+script = ExtResource("1_level")
+
+[node name="Background" type="CanvasLayer" parent="." unique_id=1755496593]
+layer = -1
+
+[node name="Sky" type="TextureRect" parent="Background" unique_id=1105515522]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_sky")
+expand_mode = 1
+
+[node name="Terrain" type="Node2D" parent="." unique_id=731650984]
+
+[node name="Actors" type="Node2D" parent="." unique_id=609716971]
+
+[node name="Player" parent="." unique_id=159408469 instance=ExtResource("2_player")]
+position = Vector2(0, 520)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1629082135]
+position = Vector2(180, -110)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=404937704]
+script = ExtResource("3_hud")
+
+[node name="BackButton" type="Button" parent="HUD" unique_id=1156610057]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = -58.0
+offset_right = 138.0
+offset_bottom = -18.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 22
+text = "BACK"
+
+[node name="DistanceLabel" type="Label" parent="HUD" unique_id=1035907931]
+offset_left = 28.0
+offset_top = 12.0
+offset_right = 420.0
+offset_bottom = 78.0
+theme_override_colors/font_color = Color(0.949, 0.776, 0.29, 1)
+theme_override_colors/font_outline_color = Color(0.055, 0.043, 0.098, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 52
+text = "0 M"
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=1481858931]
+offset_left = 32.0
+offset_top = 74.0
+offset_right = 400.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.831, 0.706, 0.478, 1)
+theme_override_colors/font_outline_color = Color(0.055, 0.043, 0.098, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 30
+text = "SCORE: 0"
+
+[node name="KillsLabel" type="Label" parent="HUD" unique_id=1087756023]
+offset_left = 32.0
+offset_top = 110.0
+offset_right = 400.0
+offset_bottom = 150.0
+theme_override_colors/font_color = Color(0.831, 0.706, 0.478, 1)
+theme_override_colors/font_outline_color = Color(0.055, 0.043, 0.098, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 30
+text = "KILLS: 0"
+
+[node name="HealthLabel" type="Label" parent="HUD" unique_id=528325804]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -310.0
+offset_top = 16.0
+offset_right = -24.0
+offset_bottom = 72.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 0.27, 0.22, 1)
+theme_override_font_sizes/font_size = 44
+text = "HEALTH: 3"
+horizontal_alignment = 2
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=764186459]
+stream = ExtResource("4_d4o5h")
+autoplay = true
