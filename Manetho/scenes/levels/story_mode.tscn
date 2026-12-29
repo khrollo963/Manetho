@@ -1,0 +1,169 @@
+[gd_scene load_steps=10 format=3 uid="uid://daxne5745i2u7"]
+
+[ext_resource type="Script" uid="uid://b5ifru7uxekvm" path="res://scenes/levels/story_mode.gd" id="1_story"]
+
+[sub_resource type="Gradient" id="Gradient_sky"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.043, 0.047, 0.129, 1, 0.157, 0.11, 0.216, 1, 0.42, 0.24, 0.1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sky"]
+gradient = SubResource("Gradient_sky")
+width = 8
+height = 256
+fill_from = Vector2(0, 0)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_glow"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.98, 0.72, 0.3, 0.34, 0.85, 0.5, 0.16, 0.13, 0.6, 0.3, 0.08, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_glow"]
+gradient = SubResource("Gradient_glow")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="StyleBoxFlat" id="SB_normal"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.075, 0.086, 0.169, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.4, 0.15, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="SB_hover"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.145, 0.13, 0.145, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.97, 0.8, 0.32, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="SB_pressed"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.035, 0.043, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.75, 0.58, 0.22, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxEmpty" id="SB_focus"]
+
+[node name="StoryMode" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_story")
+
+[node name="Sky" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_sky")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Glow" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -230.0
+offset_right = 420.0
+offset_bottom = 230.0
+grow_horizontal = 2
+grow_vertical = 2
+modulate = Color(1, 1, 1, 0.7)
+texture = SubResource("GradientTexture2D_glow")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Content" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Stack" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Content/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.99, 0.84, 0.36, 1)
+theme_override_colors/font_outline_color = Color(0.07, 0.055, 0.03, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 62
+text = "STORY MODE"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Content/Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.65, 0.52, 1)
+theme_override_font_sizes/font_size = 20
+text = "IN THE WRITING"
+horizontal_alignment = 1
+
+[node name="Blurb" type="Label" parent="Content/Stack"]
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.57, 0.6, 1)
+theme_override_font_sizes/font_size = 18
+text = "Manetho's march through the afterlife is still being written.
+Endless Run is finished and ready to play in the meantime."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Spacer" type="Control" parent="Content/Stack"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="Content/Stack"]
+custom_minimum_size = Vector2(360, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.79, 0.6, 1)
+theme_override_colors/font_hover_color = Color(1, 0.95, 0.78, 1)
+theme_override_colors/font_pressed_color = Color(0.75, 0.66, 0.48, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/focus = SubResource("SB_focus")
+theme_override_styles/normal = SubResource("SB_normal")
+theme_override_styles/hover = SubResource("SB_hover")
+theme_override_styles/pressed = SubResource("SB_pressed")
+text = "BACK TO MENU"

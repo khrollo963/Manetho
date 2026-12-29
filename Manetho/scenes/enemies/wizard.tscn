@@ -1,0 +1,80 @@
+[gd_scene load_steps=11 format=3 uid="uid://c7usba23uymyv"]
+
+[ext_resource type="Script" uid="uid://dfj4ecmhgknua" path="res://scenes/enemies/wizard.gd" id="1_m1wmd"]
+[ext_resource type="Texture2D" uid="uid://cmc574jn7xr3l" path="res://sprites/enemies/enemy_wizard_fly.png" id="2_fvtiq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0"]
+atlas = ExtResource("2_fvtiq")
+region = Rect2(2, 13, 72, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w1"]
+atlas = ExtResource("2_fvtiq")
+region = Rect2(82, 13, 72, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2"]
+atlas = ExtResource("2_fvtiq")
+region = Rect2(162, 13, 72, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3"]
+atlas = ExtResource("2_fvtiq")
+region = Rect2(242, 13, 72, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4"]
+atlas = ExtResource("2_fvtiq")
+region = Rect2(322, 13, 72, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5"]
+atlas = ExtResource("2_fvtiq")
+region = Rect2(402, 13, 72, 55)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wizard"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 8.2
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h8vco"]
+size = Vector2(64, 76)
+
+[node name="Wizard" type="Area2D"]
+script = ExtResource("1_m1wmd")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -38)
+scale = Vector2(1.38, 1.38)
+sprite_frames = SubResource("SpriteFrames_wizard")
+animation = &"fly"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -55)
+shape = SubResource("RectangleShape2D_h8vco")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+position = Vector2(0, -38)
+rect = Rect2(-40, -40, 80, 80)

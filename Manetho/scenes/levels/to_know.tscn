@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://ckx3ovpelqrml"]
+
+[ext_resource type="Script" uid="uid://budl25iw447j" path="res://scenes/levels/to_know.gd" id="1_script"]
+[ext_resource type="AudioStream" uid="uid://cvh1t24r7gsxi" path="res://audio/4. Canyon Echoes.ogg" id="2_fo77m"]
+
+[node name="ToKnow" type="Node2D" unique_id=2043981453]
+script = ExtResource("1_script")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=589921942]
+stream = ExtResource("2_fo77m")
+autoplay = true

@@ -1,0 +1,240 @@
+[gd_scene format=3 uid="uid://dtsd5knfpebrq"]
+
+[ext_resource type="Script" uid="uid://bddb63fsbad2r" path="res://scenes/menus/main_menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://s08yo5a76r7t" path="res://sprites/ui/manetho.png" id="2_statue"]
+[ext_resource type="Texture2D" uid="uid://bfeydtfustk2h" path="res://sprites/ui/torch_transparent.png" id="3_torch"]
+[ext_resource type="AudioStream" uid="uid://cyyx0igq57mp0" path="res://audio/1. Dunes of Silence.ogg" id="4_6bivr"]
+
+[sub_resource type="Gradient" id="Gradient_sky"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.043, 0.047, 0.129, 1, 0.157, 0.11, 0.216, 1, 0.42, 0.24, 0.1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sky"]
+gradient = SubResource("Gradient_sky")
+width = 8
+height = 256
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_glow"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.98, 0.72, 0.3, 0.34, 0.85, 0.5, 0.16, 0.13, 0.6, 0.3, 0.08, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_glow"]
+gradient = SubResource("Gradient_glow")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="StyleBoxFlat" id="SB_normal"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.075, 0.086, 0.169, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.4, 0.15, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="SB_pressed"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.035, 0.043, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.75, 0.58, 0.22, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="SB_hover"]
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 28.0
+content_margin_bottom = 12.0
+bg_color = Color(0.145, 0.13, 0.145, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.97, 0.8, 0.32, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxEmpty" id="SB_focus"]
+
+[node name="MainMenu" type="Control" unique_id=1602490616]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Sky" type="TextureRect" parent="." unique_id=1404263401]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_sky")
+expand_mode = 1
+
+[node name="Glow" type="TextureRect" parent="." unique_id=1816368258]
+modulate = Color(1, 1, 1, 0.9)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -330.0
+offset_right = 320.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_glow")
+expand_mode = 1
+
+[node name="Torch1" type="TextureRect" parent="." unique_id=1842330524]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -546.0
+offset_top = -60.0
+offset_right = -316.0
+offset_bottom = 170.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_torch")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Torch2" type="TextureRect" parent="." unique_id=1832051439]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 316.0
+offset_top = -60.0
+offset_right = 546.0
+offset_bottom = 170.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_torch")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Content" type="CenterContainer" parent="." unique_id=1445213439]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Stack" type="VBoxContainer" parent="Content" unique_id=60512544]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="Content/Stack" unique_id=9940716]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.99, 0.84, 0.36, 1)
+theme_override_colors/font_outline_color = Color(0.07, 0.055, 0.03, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 70
+text = "MANETHO"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Content/Stack" unique_id=842318993]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.65, 0.52, 1)
+theme_override_font_sizes/font_size = 18
+text = "AN ENDLESS RUN THROUGH THE AFTERLIFE"
+horizontal_alignment = 1
+
+[node name="Statue" type="TextureRect" parent="Content/Stack" unique_id=1643110068]
+custom_minimum_size = Vector2(330, 232)
+layout_mode = 2
+texture = ExtResource("2_statue")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spacer1" type="Control" parent="Content/Stack" unique_id=2136060812]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+
+[node name="ModeButtons" type="VBoxContainer" parent="Content/Stack" unique_id=1598768233]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StoryButton" type="Button" parent="Content/Stack/ModeButtons" unique_id=940298954]
+custom_minimum_size = Vector2(360, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.79, 0.6, 1)
+theme_override_colors/font_pressed_color = Color(0.75, 0.66, 0.48, 1)
+theme_override_colors/font_hover_color = Color(1, 0.95, 0.78, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("SB_normal")
+theme_override_styles/pressed = SubResource("SB_pressed")
+theme_override_styles/hover = SubResource("SB_hover")
+theme_override_styles/focus = SubResource("SB_focus")
+text = "STORY MODE  ·  SOON"
+
+[node name="EndlessButton" type="Button" parent="Content/Stack/ModeButtons" unique_id=991893125]
+custom_minimum_size = Vector2(360, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.92, 0.85, 1)
+theme_override_colors/font_pressed_color = Color(0.42, 0.72, 0.68, 1)
+theme_override_colors/font_hover_color = Color(0.78, 1, 0.96, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("SB_normal")
+theme_override_styles/pressed = SubResource("SB_pressed")
+theme_override_styles/hover = SubResource("SB_hover")
+theme_override_styles/focus = SubResource("SB_focus")
+text = "ENDLESS RUN"
+
+[node name="Spacer2" type="Control" parent="Content/Stack" unique_id=1712491253]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="BestLabel" type="Label" parent="Content/Stack" unique_id=1013547877]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.97, 0.8, 0.32, 1)
+theme_override_font_sizes/font_size = 21
+text = "BEST RUN: --"
+horizontal_alignment = 1
+
+[node name="HintLabel" type="Label" parent="Content/Stack" unique_id=418871635]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.6, 0.64, 1)
+theme_override_font_sizes/font_size = 18
+text = "SPACE jump  ·  DOWN slide  ·  SHIFT melee  ·  ENTER shoot"
+horizontal_alignment = 1
+
+[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=1566405849]
+stream = ExtResource("4_6bivr")
+volume_db = -1.906
+autoplay = true
