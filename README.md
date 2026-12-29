@@ -1,4 +1,4 @@
-☀️ Manetho: PLAY HERE ➡️ https://khrollo963.github.io/Manetho/
+☀️ Manetho: 
 
 ⚱️ An Egyptian Pixel-Art Adventure
 
